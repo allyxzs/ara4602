@@ -1,0 +1,33 @@
+{
+ "n": 4602,
+ "name": "Home Robots Chronicler",
+ "function": "home robots chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#80ffdb",
+ "layout": "stack",
+ "port": 46020,
+ "defaults": [
+  24.0,
+  6.0,
+  3.0,
+  6.0
+ ],
+ "result": [
+  18.0,
+  3.0,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (robot builds)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"34\" y=\"38\" width=\"52\" height=\"44\" rx=\"12\" fill=\"none\" stroke=\"#80ffdb\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"58\" r=\"6\" fill=\"#80ffdb\"/><circle cx=\"70\" cy=\"58\" r=\"6\" fill=\"#80ffdb\"/><path d=\"M60 38 V22 M60 22 h14 M46 96 h28 M34 60 H20 M86 60 h14\" stroke=\"#80ffdb\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
